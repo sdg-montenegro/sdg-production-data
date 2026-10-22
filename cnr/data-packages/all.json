@@ -661,7 +661,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "ukupno",
+                "procenat",
                 ""
               ]
             },
@@ -1496,10 +1496,10 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "članovi domaćinstva s prostorijom za pranje ruku u kojoj se nalaze voda i sapun ili deterdžent",
+                "članovi domaćinstva koji imaju mjesto za pranje ruku na kojem su prisutni voda i sapun ili deterdžent",
                 "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije koje ne dijele sa drugima",
-                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u kojima nije omogućeno puštanje vode u zajedničku kanalizaciju gdje se otpad ne prazni",
-                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u kojima nije omogućeno puštanje vode u zajedničku kanalizaciju, ali se otpad prazni",
+                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u krugu domaćinstva (bez priključka na kanalizaciju) iz kojih otpadne materije nikad nisu pražnjene ili su pražnjene i odložene u pokrivenoj jami",
+                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u krugu domaćinstva (bez priključka na kanalizaciju) iz kojih su otpadne materije uklanjane van domaćinstva radi tretmana",
                 ""
               ]
             },
@@ -2581,10 +2581,10 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "članovi domaćinstva s prostorijom za pranje ruku u kojoj se nalaze voda i sapun ili deterdžent",
+                "članovi domaćinstva koji imaju mjesto za pranje ruku na kojem su prisutni voda i sapun ili deterdžent",
                 "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije koje ne dijele sa drugima",
-                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u kojima nije omogućeno puštanje vode u zajedničku kanalizaciju gdje se otpad ne prazni",
-                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u kojima nije omogućeno puštanje vode u zajedničku kanalizaciju, ali se otpad prazni",
+                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u krugu domaćinstva (bez priključka na kanalizaciju) iz kojih otpadne materije nikad nisu pražnjene ili su pražnjene i odložene u pokrivenoj jami",
+                "članovi domaćinstva koji koriste unaprijeđene sanitarne prostorije u krugu domaćinstva (bez priključka na kanalizaciju) iz kojih su otpadne materije uklanjane van domaćinstva radi tretmana",
                 ""
               ]
             },
@@ -3450,7 +3450,7 @@
               "enum": [
                 "razredi 2/3",
                 "osnovna škola",
-                "srednja škola",
+                "niže srednje obrazovanje",
                 ""
               ]
             },
@@ -4024,7 +4024,6 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "ukupno",
                 "odnos",
                 ""
               ]
@@ -4043,17 +4042,17 @@
             "title": "Lokacija"
           },
           {
-            "name": "Age",
+            "name": "Education level",
             "type": "string",
             "constraints": {
               "enum": [
                 "osnovna škola",
-                "srednja škola",
+                "niže srednje obrazovanje",
                 "više srednje obrazovanje",
                 ""
               ]
             },
-            "title": "Starost"
+            "title": "Nivo obrazovanja"
           },
           {
             "name": "Category",

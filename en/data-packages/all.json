@@ -661,7 +661,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "total",
+                "percent",
                 ""
               ]
             },
@@ -683,7 +683,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Both 'sexes'",
+                "Both sexes",
                 "Male",
                 "Female",
                 ""
@@ -1319,7 +1319,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Both 'sexes'",
+                "Both sexes",
                 "Female",
                 "Male",
                 ""
@@ -1438,7 +1438,7 @@
             "constraints": {
               "enum": [
                 "Male",
-                "Both 'sexes'",
+                "Both sexes",
                 "FEMale",
                 ""
               ]
@@ -1496,10 +1496,10 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "household members with a handwashing room with water and soap or detergent",
+                "household members with a handwashing facility with water and soap or detergent",
                 "household members using improved sanitation facilities that they do not share with others",
-                "household members who use improved sanitary facilities where it is not possible to release water into the common sewer where waste is not emptied",
-                "household members who use improved sanitary facilities where it is not possible to let water into the common sewer, but the waste is emptied",
+                "household members using improved on-site sanitation facilities (not connected to a sewer) where excreta were never emptied or were emptied and buried in a covered pit",
+                "household members using improved on-site sanitation facilities (not connected to a sewer) where excreta were removed for treatment off-site",
                 ""
               ]
             },
@@ -2581,10 +2581,10 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "household members with a handwashing room with water and soap or detergent",
+                "household members with a handwashing facility with water and soap or detergent",
                 "household members using improved sanitation facilities that they do not share with others",
-                "household members who use improved sanitary facilities where it is not possible to release water into the common sewer where waste is not emptied",
-                "household members who use improved sanitary facilities where it is not possible to let water into the common sewer, but the waste is emptied",
+                "household members using improved on-site sanitation facilities (not connected to a sewer) where excreta were never emptied or were emptied and buried in a covered pit",
+                "household members using improved on-site sanitation facilities (not connected to a sewer) where excreta were removed for treatment off-site",
                 ""
               ]
             },
@@ -3975,7 +3975,7 @@
                 "All area",
                 "Urban",
                 "Rural",
-                "Both 'sexes'",
+                "Both sexes",
                 ""
               ]
             },
@@ -3986,7 +3986,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Both 'sexes'",
+                "Both sexes",
                 "Female",
                 "Male",
                 "all ages",
@@ -4024,7 +4024,6 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "total",
                 "ratio",
                 ""
               ]
@@ -4043,7 +4042,7 @@
             "title": "Location"
           },
           {
-            "name": "Age",
+            "name": "Education level",
             "type": "string",
             "constraints": {
               "enum": [
@@ -4053,7 +4052,7 @@
                 ""
               ]
             },
-            "title": "Age"
+            "title": "Education level"
           },
           {
             "name": "Category",
@@ -5991,7 +5990,7 @@
             "type": "string",
             "constraints": {
               "enum": [
-                "Both 'sexes'",
+                "Both sexes",
                 "Female",
                 "Male",
                 ""
